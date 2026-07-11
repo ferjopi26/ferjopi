@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Classes</title>
+
+        <link href="css/theme.css" rel="stylesheet">
+        <link href="css/modal.css" rel="stylesheet">
+
+        <script type="text/javascript" src="../js/classes.js"></script>
+    </head>
+    <body>
+        <div>
+            <nav class="navbar">
+                <a href="#" class="navbar-brand">FERJOPI</a>
+                <nav class="navbar navbar-nav">
+                    <a href="" class="navbar-item">Gestão Financeira</a>
+                </nav>
+                <nav class="navbar navbar-img">
+                    <a class="navbar-img" id="clock" style="margin-top: 0.5rem; margin-bottom:0.5rem; font-size:1rem"></a>
+                    <img class="navbar-img" id="img_logo" src="../img/documento.png"/>
+                </nav>
+            </nav>
+            <div class="main-container2">
+                <div class="sidemenu">
+                    <a href="itens.html" class="navbar-item">Voltar</a>
+                </div>
+                <div class="app-container">
+                    <h3 class="sidenav-header modalHeader">Classes</h3>
+                    <hr>
+                    <div class="modalContent" style="padding-top: 10px; width: 55rem">
+                        <label>Data</label>
+                        <input type="date" class="input" id="input_dataini" onchange="getItens()" />
+                        <input type="date" class="input" id="input_datafin" onchange="getItens()" />
+                        <label class="form-label">Classe</label>
+                        <select class="input" id="cmbClasse" style="width: 20rem;" onchange="getItens()"></select>
+                        <a href="javascript:novaClasse()" class="ok" style="width: 6rem;">Nova Classe</a>
+                    </div>
+                    <!--div class="row" style="margin-top:1rem; margin-bottom:1rem">
+                        <label class="form-label">Data</label>
+                        <input type="date" class="form-control" id="input_dataini" onchange="getItens()" />
+                        <input type="date" class="form-control" id="input_datafin" onchange="getItens()" />
+                        <label class="form-label">Classe</label>
+                        <select class="form-control" id="cmbClasse" style="width: 20rem;" onchange="getItens()"></select>
+                        <button type="button" class="btn btn-primary" onclick="novaClasse()">Nova Classe</button>
+                    </div-->
+                    <hr>
+                    <div class="o-auto" style="margin: 10px;">
+                        <table class="table" id="tabela">
+                            <thead>
+                                <tr>
+                                    <th>Id</th>
+                                    <th>Data</th>
+                                    <th>Item</th>
+                                    <th>Valor</th>
+                                    <th>Tipo</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ----------- modalNovaClasse --------- -->
+        <div id="modalNovaClasse" class="modalWindow">
+            <div>
+                <div class="modalFooter modalHeader">
+                    <h2>Nova Classe</h2>
+                </div>
+                <div class="modalContent">
+                    <div class="row">
+                        <div class="col">
+                            <label>Classe</label>
+                        </div>
+                        <div class="col">
+                            <input type="text" class="input" id="inputNewClasse" style="width: 30rem;">
+                        </div>
+                    </div>
+                </div>
+                <div class="modalFooter">
+                    <a href="" title="Inserir novo registro" class="ok">Novo</a>
+                    <a href="" title="Salva o novo registro" class="ok">Salvar</a>
+                    <a href="#" title="Volta" class="ok">Fechar</a>
+                    <div class="clear"></div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

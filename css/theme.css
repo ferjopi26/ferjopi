@@ -1,0 +1,380 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, sans-serif;
+    font-size: 15px;
+  }
+  
+  body {
+    font-size: 16px;
+    overflow: hidden;
+  }
+  
+  h1 {
+    font-size: 2.25rem;
+  }
+  
+  h2 {
+    font-size: 2rem;
+  }
+  
+  h3 {
+    font-size: 1.75rem;
+  }
+  
+  h4 {
+    font-size: 1.5rem;
+  }
+  
+  h5 {
+    font-size: 1.25rem;
+  }
+  
+  h6 {
+    font-size: 1rem;
+  }
+
+  .navbar{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+    background-color: #94D2BD;
+}
+
+.navbar .navbar-img{
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+    font-size: 1.5rem;
+}
+
+.navbar .navbar-nav{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: row;
+}
+
+.navbar-nav .navbar-item{
+    padding: 0 1rem;
+    text-decoration: none;
+    font-size: 20px;
+    color: #000000;
+    padding: 1rem 0.5rem;
+}
+
+.navbar .navbar-brand{
+    text-decoration: none;
+    font-size: 20px;
+    color: #000000;
+    padding: 1rem 1rem;
+}
+
+.sidenav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    min-height: 100vh;
+    background-color: #edf6f9;
+    min-width: 14rem;
+}
+
+.sidenav-header {
+margin-bottom: 1rem;
+color: #189CDA;
+}
+
+.sidemenu{
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.67);
+    width: 212px;
+    min-height: calc(100vh - 55px);
+    margin-right: 10px;
+    /*padding-left: 10px;*/
+}
+
+.sidemenu > a{
+text-decoration: none;
+color: rgba(255,255,255,0.89);
+/*width: 100%;*/
+border-bottom: 1px solid rgba(255,255,255,0.89);
+padding: 0.5rem 1rem 0.5rem 1rem;
+margin: 0 0.25rem;
+}
+
+.sidemenu > a:hover{
+background-color: #189CDA;/*rgba(0, 0, 0, 0.1);*/
+color: #000;
+}
+ 
+.sidenav > .btn {
+margin-bottom: 1rem;
+width: 100%;
+text-align: center;
+}
+
+.main-container2{
+display:flex;
+flex-direction: row;
+width: 100%;
+height: calc(100vh - 55px);
+}
+
+.main-container2{
+    display:flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.app-container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 2rem;
+}
+
+.d-row{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.d-row > .form-label, .form-control{
+  margin-right: 0.5rem;
+}
+
+.d-col {
+    display: flex;
+    flex-direction: column;
+}
+
+.o-auto {
+  height: 680px;
+  overflow-y: auto !important;
+}
+
+#cmbClasses{
+  width: 20rem;
+}
+
+table thead{
+  position: sticky;
+  background-color: white;
+  border-bottom: 2px solid #ced4da;/*rgba(0, 0, 0, 0.2);*/
+  inset-block-start: 0; /* "top" */
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    /*overflow: auto;*/
+}
+
+  .table > thead > tr {
+    /*border-bottom: 2px solid rgba(0, 0, 0, 0.2);*/
+}
+
+  .table > thead > tr > th {
+    border: 1px solid #CED4DA;
+    padding-left: 1rem;
+    text-align: left;
+    height: 2rem;
+}
+
+  .table > tbody > tr:nth-child(odd) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+  
+.table > tbody > tr > td {
+    border: 1px solid #CED4DA;
+    text-align: left;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    height: 2rem;
+}
+.table > tbody > tr:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.form-control {
+    outline: none;
+    border-radius: 0.25rem;
+    border: 1px solid #ced4da;
+    height: 2.5rem;
+    padding: 0.5rem;
+    margin-top: 1px;
+    margin-bottom: 5px;
+    margin-left: 0px;
+    font-size: 1rem;
+    font-weight: 400;
+    width: 10%;
+    height: 35px;
+    background-color: #FFFFFF;
+}
+
+#inputObs{
+  width: 40rem;
+  height: 10rem;
+}
+
+#inputId{
+  width: 5rem;
+  text-align: right;
+}
+
+#tabela{
+  width: 80rem;
+}
+  
+.form-label{
+    outline: none;
+    border: none;
+    text-align: left;
+    margin-right: 1px;
+    /*width: 100%;*/
+    /*margin-top: 5px;*/
+}
+  
+  .form-group {
+    margin-bottom: 1rem;
+}
+
+.card-badge{
+  width: 10rem;/*100%;*/
+  height: 3.5rem;
+  padding: 1rem 1rem;
+  border: 1px solid rgb(118, 118, 118);/*rgba(0, 0, 0, 0.3);*/
+  /*border-radius: 0.25rem;*/
+  background-color: #fff3b0;/*#efefef;
+  /*border-left-color: #40916c;*/
+  /*border-left-width: 5px;*/
+  display: flex;
+  flex-direction: column;
+  margin-right: 0.1rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-badge:last-child {
+  margin-right: 0;
+}
+
+.card-badge > h4{
+  margin-bottom: .5rem;
+}
+
+.card{
+  border: 1px solid #C0C0C0;
+  border-radius: 4px;
+  margin: 4px;
+  /*padding: 4px;*/
+  width: 30rem;
+  /*min-height: 10rem;*/
+  
+}
+
+.card > .card-header{
+  display: flex;
+  flex-direction: column;
+  /*background-color: #d8f3dc;*/
+  /*background-color: #edede9;*/
+  padding: 1rem 1rem;
+  color: #189CDA;
+}
+
+.card > .card-body{
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+  /*min-height: 20rem;*/
+}
+
+.card > .card-footer{
+  display: flex;
+  flex-direction: row;
+  /*background-color: #edede9;*/
+  /*padding: 1rem 1rem;*/
+}
+
+#img_logo{
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
+
+.card-body{
+  display: flex;
+  flex-direction: row;
+  padding: 1rem 1rem;
+  font-size: 1rem;
+}
+
+.table-card{
+  border: 1px solid #C0C0C0;
+  border-radius: 4px;
+  height: 34rem;
+  width: 100%;
+  margin: 10px;
+}
+
+.line{
+  width: 100%;
+  height: 20px;
+  /*border: solid;*/
+}
+
+.btn{
+  border-radius: 5px;
+  border: transparent;
+  height: 2.5rem;
+  min-width: 5rem;
+  font-family: Helvetica;
+  font-size: 1rem;
+  margin: .5rem;
+  padding-left: .5rem;
+  padding-right: .5rem;
+}
+
+.btn {
+  border-radius: 5px;
+  border: transparent;
+  height: 2.5rem;
+  min-width: 5rem;
+  font-family: Helvetica;
+  font-size: 1rem;
+  margin: .5rem;
+  padding-left: .5rem;
+  padding-right: .5rem;
+}
+
+.btn-secondary{
+  background-color:  rgba(0,0,0,0.2);
+}
+
+.btn-primary{
+  background-color:  #0077b6;
+  color: white;
+}
+
+.btn-success{
+  background-color: #4d908e;
+  color: white;
+}
+.btn-alert{
+  background-color: #ffbd00;
+  color: rgba(red, green, blue, alpha);
+}
+.btn-danger{
+  background-color: #ff0054;
+  color: white;
+}
+
+/*a .btn{
+  text-align: center;
+  text-decoration: none;
+  vertical-align:middle;
+  cursor: pointer;
+}*/

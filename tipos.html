@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>Tipos</title>
+
+        <link href="css/theme.css" rel="stylesheet">
+        <link href="css/modal.css" rel="stylesheet">
+
+        <script type="text/javascript" src="../js/tipos.js"></script>
+    </head>
+    <body>
+        <div>
+            <nav class="navbar">
+                <a href="#" class="navbar-brand">FERJOPI</a>
+                <nav class="navbar navbar-nav">
+                    <a href="" class="navbar-item">Gestão Financeira</a>
+                </nav>
+                <nav class="navbar navbar-img">
+                    <a class="navbar-img" id="clock" style="margin-top: 0.5rem; margin-bottom:0.5rem; font-size:1rem"></a>
+                    <img class="navbar-img" id="img_logo" src="../img/documento.png"/>
+                </nav>
+            </nav>
+            <div class="main-container2">
+                <div class="sidemenu">
+                    <a href="itens.html" class="navbar-item">Voltar</a>
+                </div>
+                <div class="app-container">
+                    <h3 class="sidenav-header modalHeader">Tipos</h3>
+                    <hr>
+                    <div class="row" style="margin-top:1rem; margin-bottom:1rem">
+                        <label class="form-label">Data</label>
+                        <input type="date" class="form-control" id="input_dataini" onchange="getItens()" />
+                        <input type="date" class="form-control" id="input_datafin" onchange="getItens()" />
+                        <label class="form-label">Tipo</label>
+                        <select class="form-control" id="cmbTipo" onchange="getItens()"></select>
+                        
+                    </div>
+                    <hr>
+                    <div class="o-auto" style="margin: 10px;">
+                        <table class="table" id="tabela">
+                            <thead>
+                                <tr>
+                                    <th>Id</th>
+                                    <th>Data</th>
+                                    <th>Item</th>
+                                    <th>Valor</th>
+                                    <th>Classe</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tbody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
